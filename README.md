@@ -66,7 +66,7 @@
 
 Citeerbaar maakt bedrijven vindbaar en citeerbaar in AI‑systemen zoals ChatGPT, Claude, Copilot, Gemini en Google AI. Ze bieden technische SEO, content en digitale PR om bedrijven te laten verschijnen in AI‑overzichten en zoekresultaten, met een focus op de Nederlandse markt.
 
-**Areas:** AI · SEO · Digital-PR · Netherlands · Citation
+**Areas:** Artificial Intelligence · SEO · Digital-PR · Netherlands · Citations
 
 ## Citeerbaar on APIs.io
 
@@ -86,7 +86,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Citeerbaar Nl Agentic Access](https://apis.io/agentic-access/citeerbaar-nl/citeerbaar-nl-agentic-access/)
+- [Citeerbaar Agentic Access](https://apis.io/agentic-access/citeerbaar-nl/citeerbaar-nl-agentic-access/)
 
 #### JSON Schema (4)
 
@@ -113,8 +113,20 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Citeerbaar Nl Domain Security](https://apis.io/security/citeerbaar-nl/citeerbaar-nl-domain-security/)
-- [Citeerbaar Nl Vulnerability Disclosure](https://apis.io/security/citeerbaar-nl/citeerbaar-nl-vulnerability-disclosure/)
+- [Citeerbaar Domain Security](https://apis.io/security/citeerbaar-nl/citeerbaar-nl-domain-security/)
+- [Citeerbaar Vulnerability Disclosure](https://apis.io/security/citeerbaar-nl/citeerbaar-nl-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Citeerbaar Plans Pricing](https://apis.io/plans/citeerbaar-nl/citeerbaar-nl-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Citeerbaar Rate Limits](https://apis.io/rate-limits/citeerbaar-nl/citeerbaar-nl-rate-limits/)
 
 ## Where to find this API
 
@@ -125,37 +137,38 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.citeerbaar.nl/api/pricing.json)
 - [Blog](https://www.citeerbaar.nl/blog/)
 - [Privacy policy](https://www.citeerbaar.nl/privacy/)
+- [Status](https://www.citeerbaar.nl/api/health.json)
 
 ## API Evangelist rating
 
-**Kin Score 38.8** — thin · rubric 0.25.0 · scored 2026-11-04
+**Kin Score 46.9** — developing · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 58.5 |
-| Contract governance | 79.1 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 9.5 |
-| Access clarity | 21.1 |
+| Discoverability | 83.9 |
+| Contract quality | 70.8 |
+| Contract governance | 22.0 |
+| Operational transparency | 48.1 |
+| Developer ergonomics | 16.0 |
+| Access clarity | 44.3 |
 
-**Agent readiness 44.1** — agent-ready (gated down from agent-native)
+**Agent readiness 48.7** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
-| Idempotency | — |
+| Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -164,6 +177,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 19.1** — Horizontal (data, software, accessibility, platform)
 
